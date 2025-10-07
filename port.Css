@@ -1,0 +1,56 @@
+body{
+    background-color: tomato;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+
+}
+.card{
+    padding: 4em;
+    background-color: bisque;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 620px;
+}
+.pic{
+    border-radius: 50%;
+    width: 150px;
+}
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 10px 10px 15px rgba (0,0,0,0.5);
+}
+h1{
+    
+    font-size: xx-large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif,;
+    font-weight: bold;
+    color: rgb(203, 5, 75);
+    position: relative;
+    left: 150px;
+}
+.about{
+    font-size: xx-large;
+    font-weight:bold;
+    background-color: ghostwhite;
+}
+#Hassan{
+    color:black;
+    position: relative;
+    left: 50px;
+}
+.button{
+    background-color: bisque;
+    display: flex;
+    justify-content: start , space-between;
+
+    padding: 0%;
+
+}
